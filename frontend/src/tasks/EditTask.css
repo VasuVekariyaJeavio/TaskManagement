@@ -1,0 +1,92 @@
+.edit-task-page {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6fb;
+  padding: 24px;
+}
+
+.edit-task-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edit-task-card h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.edit-task-card input,
+.edit-task-card textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+}
+
+.edit-task-card textarea {
+  resize: none;
+}
+
+.edit-task-card input:focus,
+.edit-task-card textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.25);
+}
+
+.priority-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.priority-field label {
+  font-size: 14px;
+  color: #555;
+}
+
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #333;
+}
+
+.checkbox-field input {
+  width: 16px;
+  height: 16px;
+}
+
+.edit-task-card button {
+  margin-top: 8px;
+  padding: 12px;
+  background: #667eea;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.edit-task-card button:hover {
+  background: #5a6fdc;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .edit-task-card {
+    padding: 24px;
+  }
+}
